@@ -11,8 +11,8 @@ First, we analyzed the problem and the customer's needs. In this case, we took a
 Once the needs were identified, a flowchart was developed to organize and help understand the logic of what our system would be.
 
 ## Flowchart for the Inventory Record System
+<img width="440" height="1408" alt="REVIEW 1" src="https://github.com/user-attachments/assets/6537d625-41b6-4e56-acc8-3efbd6a7b149" />
 
-<img width="560" height="1680" alt="Flowchart" src="https://github.com/user-attachments/assets/e91d20fe-48a0-4bd0-b7da-a200884e76ec" />
 
 Subsequently, we proceeded to create the code that would help us make the client's requests functional.
 
